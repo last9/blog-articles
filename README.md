@@ -3,10 +3,10 @@ All the [Last9 blog](https://last9.io/blog) articles. [Subscribe](https://last9.
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
 - [Log Enrichment in OpenTelemetry Collector: Lookups and GeoIP](https://last9.io/blog/otel-collector-lookup-enrichment-reference-data/)
+- [AI Agent Permissions for Incident Investigation](https://last9.io/blog/ai-agent-production-access-guardrails/)
 - [No data alerts, panel summary values, and deltas](https://last9.io/changelog/no-data-alerts-panel-summary-values-and-deltas/)
 - [Best Observability Platforms for High-Cardinality Metrics &lpar;2026&rpar;](https://last9.io/blog/best-observability-platforms-high-cardinality/)
 - [Hybrid Cloud Monitoring: On-Prem, Cloud and Serverless](https://last9.io/blog/hybrid-cloud-monitoring/)
-- [Mainframe Observability: Trace Legacy Backends with OpenTelemetry](https://last9.io/blog/mainframe-observability-opentelemetry/)
 <!-- BLOG-POST-LIST:END -->
 - [Influx vs. Prometheus](https://last9.io/blog/prometheus-vs-influxdb/)
 - [Prometheus Alternatives](https://last9.io/blog/prometheus-alternatives/)
