@@ -6,7 +6,7 @@ All the [Last9 blog](https://last9.io/blog) articles. [Subscribe](https://last9.
 - [Grafana Backend: Keep Grafana, Replace the Storage Layer](https://last9.io/blog/keep-grafana-replace-backend/)
 - [OpenTelemetry Docker Logs: Collect and Enrich Container Logs](https://last9.io/blog/opentelemetry-docker-logs/)
 - [OpenTelemetry Collector Elasticsearch Exporter: Config and 413s](https://last9.io/blog/opentelemetry-elasticsearch-exporter/)
-- [Log Enrichment in OpenTelemetry Collector: Lookups and GeoIP](https://last9.io/blog/otel-collector-lookup-enrichment-reference-data/)
+- [What Observability Stack Do AI Coding Agents Need?](https://last9.io/blog/observability-for-ai-coding-agents/)
 <!-- BLOG-POST-LIST:END -->
 - [Influx vs. Prometheus](https://last9.io/blog/prometheus-vs-influxdb/)
 - [Prometheus Alternatives](https://last9.io/blog/prometheus-alternatives/)
