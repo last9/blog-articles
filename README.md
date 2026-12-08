@@ -2,11 +2,11 @@ All the [Last9 blog](https://last9.io/blog) articles. [Subscribe](https://last9.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Datadog OTel Migration: Move Without Downtime](https://last9.io/blog/datadog-to-opentelemetry-migration/)
-- [Grafana Backend: Keep Grafana, Replace the Storage Layer](https://last9.io/blog/keep-grafana-replace-backend/)
-- [OpenTelemetry Docker Logs: Collect and Enrich Container Logs](https://last9.io/blog/opentelemetry-docker-logs/)
-- [OpenTelemetry Collector Elasticsearch Exporter: Config and 413s](https://last9.io/blog/opentelemetry-elasticsearch-exporter/)
-- [What Observability Stack Do AI Coding Agents Need?](https://last9.io/blog/observability-for-ai-coding-agents/)
+- [Best Managed Prometheus Backends for Production Metrics](https://last9.io/blog/best-prometheus-backends/)
+- [Cursor MCP Server: Query Prometheus, Logs, and Traces](https://last9.io/blog/cursor-mcp-server/)
+- [Grafana Cloud Alternatives: 7 Options Compared](https://last9.io/blog/grafana-cloud-alternatives/)
+- [New Relic Alternatives in 2026: 7 Options for Kubernetes Teams](https://last9.io/blog/new-relic-alternatives/)
+- [What Is a Telemetry Control Plane?](https://last9.io/blog/what-is-a-telemetry-control-plane/)
 <!-- BLOG-POST-LIST:END -->
 - [Influx vs. Prometheus](https://last9.io/blog/prometheus-vs-influxdb/)
 - [Prometheus Alternatives](https://last9.io/blog/prometheus-alternatives/)
