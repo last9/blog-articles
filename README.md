@@ -2,11 +2,11 @@ All the [Last9 blog](https://last9.io/blog) articles. [Subscribe](https://last9.
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [How We Cut Our MCP Server&#39;s Context Cost by 98%](https://last9.io/blog/mcp-server-context-cost-code-mode/)
 - [Charts in AI Assistant answers](https://last9.io/changelog/charts-in-ai-assistant-answers/)
 - [Observability at Scale: Architecture for 100 GB a Day](https://last9.io/blog/observability-architecture-100gb-per-day/)
 - [Bring Your Own Cloud Observability: When BYOC Fits](https://last9.io/blog/what-is-byoc-observability/)
 - [One Backend or Separate Systems for Logs, Metrics and Traces?](https://last9.io/blog/single-vs-separate-observability-backends/)
-- [Observability MCP Servers: What They Are and Best Options](https://last9.io/blog/observability-mcp-servers/)
 <!-- BLOG-POST-LIST:END -->
 - [Influx vs. Prometheus](https://last9.io/blog/prometheus-vs-influxdb/)
 - [Prometheus Alternatives](https://last9.io/blog/prometheus-alternatives/)
